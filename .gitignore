@@ -1,0 +1,14 @@
+# Ignore virtual environment folder
+venv/
+.venv/
+.venv/*
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+build/ 
+dist/
+*.log 
+pip-log.txt
+htmlcov/
+.coverage 
